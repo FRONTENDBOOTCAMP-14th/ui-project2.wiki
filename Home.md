@@ -1,1 +1,1 @@
-Welcome to the project-team-2 wiki!
+프로젝트 개요 / 팀원 소개입니다
