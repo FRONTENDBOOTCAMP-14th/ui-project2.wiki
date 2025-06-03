@@ -63,7 +63,7 @@ project-team-2/
 - ✅ **장바구니 페이지** (김민지): 완료, 접근성 개선 중
 - 🔄 **제품상세 페이지** (김상훈): CSS 마무리 단계
 - 🔄 **제품리스트 페이지** (이성은): Header/Footer 연결 중
-- ⏳ **로그인/회원가입 페이지** (최도형): 진행 상황 확인 필요
+- ✅ **로그인/회원가입 페이지** (최도형): 완료
 
 ## 🔗 주요 링크
 - **GitHub Repository**: [project-team-2](https://github.com/FRONTENDBOOTCAMP-14th/project-team-2)
