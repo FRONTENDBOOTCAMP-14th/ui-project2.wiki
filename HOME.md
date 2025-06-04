@@ -3,7 +3,7 @@
 
 ## 🏢 프로젝트 개요: 칼리(Karly) UI구현 프로젝트  
 **팀명**: 일석2조  
-**기간**: 2025년 05월 27일 ~ 2025년 06월 05일  
+**기간**: 2025년 05월 26일(월) ~ 2025년 06월 05일(목)
 **목표**: 디자인 시안을 바탕으로 UI구현 및 반응형 웹사이트 구현
 
 ## 👥 팀 구성
@@ -33,25 +33,27 @@
 ## 📁 프로젝트 구조
 ```
 project-team-2/
-├── index.html                 # 메인 인덱스 페이지
-├── components/                # 재사용 가능한 컴포넌트
-│   ├── header/
-│   ├── footer/
-│   ├── sidebar/
-│   └── js/                   # JavaScript 파일들
-├── pages/                    # 각 페이지별 폴더
-│   ├── main/                 # 메인 페이지 (정우진)
-│   ├── cart/                 # 장바구니 페이지 (김민지)
-│   ├── product-detail/       # 제품상세 페이지 (김상훈)
-│   ├── product-list/         # 제품리스트 페이지 (이성은)
-│   └── auth/                 # 로그인/회원가입 페이지 (최도형)
-├── assets/                   # 이미지, 폰트 등 자산
-│   ├── images/
-│   └── fonts/
-└── css/                      # 스타일 파일
-    ├── theme.css             # 공통 테마
-    ├── modern-reset.css      # CSS 리셋
-    └── components/           # 컴포넌트별 스타일
+├── index.html                # 메인 인덱스 페이지
+├── src/                      
+│   ├──components/            # 컴포넌트 폴더
+│   │  ├── header/
+│   │  ├── footer/
+│   │  ├── sidebar/
+│   │  └── js/                # JavaScript 폴더
+│   ├── pages/                # 페이지별 폴더
+│   │  ├── main/              # 메인 페이지 (정우진)
+│   │  ├── cart/              # 장바구니 페이지 (김민지)
+│   │  ├── product-detail/    # 제품상세 페이지 (김상훈)
+│   │  ├── product-list/      # 제품리스트 페이지 (이성은)
+│   │  ├── login/             # 로그인 페이지 (최도형)
+│   │  └── register/          # 회원가입 페이지 (최도형)
+│   ├── assets/               # 이미지, 폰트 등 자산
+│   │  ├── images/
+│   │  └── svg/
+│   └── common/               # 스타일 파일
+│      ├── theme.css          # 공통 테마
+│      ├── modern-reset.css   # CSS 리셋
+│      └── components/        # 컴포넌트별 스타일
 ```
 
 ## 📋 페이지별 진행 상황
