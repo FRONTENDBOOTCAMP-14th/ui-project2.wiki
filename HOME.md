@@ -56,40 +56,16 @@
 │   │  │   ├──📁 index-header
 │   │  │   ├──📁 page-nav
 │   │  │   └──📁 team-card
-│   │  ├── 📁 molecules          # 분자단위 컴포넌트
+│   │  ├── 📁 molecules          # 분자 컴포넌트
 │   │  │   ├──📁 address-info
-│   │  │   ├──📁 btn-navi
-│   │  │   ├──📁 checkbox
-│   │  │   ├──📁 footer-about
-│   │  │   ├──📁 footer-certification
-│   │  │   ├──📁 footer-copyright
 │   │  │   ├──📁 footer-CS
 │   │  │   ├──📁 footer-sns
 │   │  │   ├──📁 form-row
 │   │  │   ├──📁 gnb
-│   │  │   ├──📁 header-beaty-link
-│   │  │   ├──📁 header-btn-box
-│   │  │   ├──📁 header-login
-│   │  │   ├──📁 header-logo
-│   │  │   ├──📁 header-search-bar
-│   │  │   ├──📁 input-review
-│   │  │   ├──📁 items-status
-│   │  │   ├──📁 list-header
-│   │  │   ├──📁 list-nav
-│   │  │   ├──📁 lnb
-│   │  │   ├──📁 lnb-btn
-│   │  │   ├──📁 login-input
-│   │  │   ├──📁 order-notice
-│   │  │   ├──📁 price-info
-│   │  │   ├──📁 radio
-│   │  │   ├──📁 recommend-button
-│   │  │   ├──📁 review-product
-│   │  │   ├──📁 review-title
-│   │  │   ├──📁 select-items
 │   │  │   ├──📁 site-map
 │   │  │   ├──📁 title
-│   │  │   └──📁 top-banner
-│   │  ├── 📁 organisms          # 분자+원자 조립 컴포넌트
+│   │  │   └──📁 top-banner 
+│   │  ├── 📁 organisms          # 유기체 컴포넌트
 │   │  │   ├──📁 agreement
 │   │  │   ├──📁 cart-components
 │   │  │   ├──📁 cart-order-menu
@@ -98,9 +74,8 @@
 │   │  │   ├──📁 main-card
 │   │  │   ├──📁 main-sidebar
 │   │  │   ├──📁 order-items
+│   │  │   ~
 │   │  │   ├──📁 popup-inquiry-components
-│   │  │   ├──📁 popup-review-components
-│   │  │   ├──📁 product-list
 │   │  │   ├──📁 products
 │   │  │   └──📁 sidemenu
 │   │  └──📁 js                 # JavaScript
