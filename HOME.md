@@ -40,23 +40,23 @@
 │   │   ├──📁 woff2 
 │   │   └── pretendardvariable.css         
 ├──📁 src
-│   ├──📁 assets                # 이미지, 폰트 등
+│   ├──📁 assets                 # 이미지, 폰트 등
 │   │  ├──📁 images
 │   │  └──📁 svg
-│   └──📁 common                # 스타일 파일
+│   └──📁 common                 # 전역 스타일(CSS) 파일
 │      ├── theme.css             
 │      └── modern-reset.css                          
-│   ├──📁 components             # 컴포넌트 폴더
-│   │  ├──📁 atoms               # 원자단위 컴포넌트 폴더
+│   ├──📁 components             # 컴포넌트
+│   │  ├──📁 atoms               # 원자단위 컴포넌트
 │   │  │   ├──📁 button-login
 │   │  │   └──📁 button-product
-│   │  ├──📁 index               # 인덱스페이지 컴포넌트 폴더
+│   │  ├──📁 index               # 인덱스페이지
 │   │  │   ├──📁 accordion-components
 │   │  │   ├──📁 index-footer
 │   │  │   ├──📁 index-header
 │   │  │   ├──📁 page-nav
 │   │  │   └──📁 team-card
-│   │  ├── 📁 molecules          # 분자단위 컴포넌트 폴더
+│   │  ├── 📁 molecules          # 분자단위 컴포넌트
 │   │  │   ├──📁 address-info
 │   │  │   ├──📁 btn-navi
 │   │  │   ├──📁 checkbox
@@ -89,7 +89,7 @@
 │   │  │   ├──📁 site-map
 │   │  │   ├──📁 title
 │   │  │   └──📁 top-banner
-│   │  ├── 📁 organisms          # 분자+원자 조립 컴포넌트 폴더
+│   │  ├── 📁 organisms          # 분자+원자 조립 컴포넌트
 │   │  │   ├──📁 agreement
 │   │  │   ├──📁 cart-components
 │   │  │   ├──📁 cart-order-menu
@@ -103,7 +103,7 @@
 │   │  │   ├──📁 product-list
 │   │  │   ├──📁 products
 │   │  │   └──📁 sidemenu
-│   │  └──📁 js                 # JavaScript 폴더
+│   │  └──📁 js                 # JavaScript
 │   ├──📁 pages                 # 페이지별 폴더
 │   │  ├──📁 main               # 메인 페이지
 │   │  │   └── main.html 
@@ -127,7 +127,7 @@
 │   │  │   └── register.css
 ├── .gitignore                   
 ├── .prettierrc.cjs
-├── index.html                   # 메인 인덱스 페이지                   
+├── index.html                   # 메인 인덱스                   
 ├── package-lock.json                   
 ├── package.json                   
 ├── README.md                     
