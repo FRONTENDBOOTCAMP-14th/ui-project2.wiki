@@ -72,8 +72,6 @@
 │   │  │   ├──📁 main-sidebar
 │   │  │   ├──📁 order-items
 │   │  │   ~
-│   │  │   ├──📁 popup-inquiry-components
-│   │  │   ├──📁 products
 │   │  │   └──📁 sidemenu
 │   │  └──📁 js                 # JavaScript
 │   ├──📁 pages                 # 페이지별 폴더
