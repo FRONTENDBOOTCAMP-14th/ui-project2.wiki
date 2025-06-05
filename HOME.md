@@ -63,15 +63,12 @@
 │   │  │   ├──📁 form-row
 │   │  │   ├──📁 gnb
 │   │  │   ├──📁 site-map
-│   │  │   ├──📁 title
+│   │  │   ~
 │   │  │   └──📁 top-banner 
 │   │  ├── 📁 organisms          # 유기체 컴포넌트
 │   │  │   ├──📁 agreement
-│   │  │   ├──📁 cart-components
-│   │  │   ├──📁 cart-order-menu
 │   │  │   ├──📁 footer
 │   │  │   ├──📁 header
-│   │  │   ├──📁 main-card
 │   │  │   ├──📁 main-sidebar
 │   │  │   ├──📁 order-items
 │   │  │   ~
@@ -108,13 +105,6 @@
 ├── README.md                     
 └── vite.config.js   
 ```
-
-## 📋 페이지별 진행 상황
-- ✅ **메인 페이지** (정우진): 완료
-- ✅ **장바구니 페이지** (김민지): 완료
-- ✅ **제품상세 페이지** (김상훈): 완료
-- ✅ **제품리스트 페이지** (이성은): 완료
-- ✅ **로그인/회원가입 페이지** (최도형): 완료
 
 ## 🔗 주요 링크
 - **배포사이트**: [배포URL](https://1stone2team.netlify.app/)
